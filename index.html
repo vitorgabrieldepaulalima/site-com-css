@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Sport Club Corinthians Paulista</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Faixa superior -->
+  <div class="faixa">Vai Corinthians!</div>
+
+  <table>
+    <!-- Cabeçalho -->
+    <tr height="120">
+      <td colspan="3" align="center" class="header">
+        <img src="Corinthians_simbolo.png" alt="Escudo do Corinthians" class="escudo">
+        <h1>Sport Club Corinthians Paulista</h1>
+      </td>
+    </tr>
+
+    <!-- Menu | Conteúdo | Links externos -->
+    <tr height="400">
+      <!-- Menu -->
+      <td width="20%" valign="top">
+        <h3>Menu</h3>
+        <button onclick="mostrar('historia')">História</button><br><br>
+        <button onclick="mostrar('titulos')">Títulos</button><br><br>
+        <button onclick="mostrar('idolos')">Ídolos</button><br><br>
+        <button onclick="mostrar('galeria')">Galeria</button><br><br>
+      </td>
+
+      <!-- Conteúdo -->
+      <td width="60%" valign="top">
+        <div id="conteudo">
+          <h2>Bem-vindo!</h2>
+          <p>Esse é o site sobre o Corinthians. Use o menu para navegar e ver as fotos do time.</p>
+          <img src="41bcfd9ab658ebaac1661f58080aad6b.jpg" alt="Arena Corinthians" class="foto-grande">
+        </div>
+      </td>
+
+      <!-- Links Externos -->
+      <td width="20%" valign="top" align="center">
+        <h3>Links Externos</h3>
+        <a href="https://www.corinthians.com.br" target="_blank">Site Oficial</a><br><br>
+        <a href="https://ge.globo.com/futebol/times/corinthians/" target="_blank">Notícias GE</a><br><br>
+        <a href="https://pt.wikipedia.org/wiki/Sport_Club_Corinthians_Paulista" target="_blank">Wikipedia</a>
+      </td>
+    </tr>
+
+    <!-- Rodapé -->
+    <tr height="50">
+      <td colspan="3" align="center">
+        <small>&copy; 2025 - Site feito por Vitor Gabriel De Paula Lima</small>
+      </td>
+    </tr>
+  </table>
+
+  <script>
+    function mostrar(secao) {
+      const conteudo = document.getElementById("conteudo");
+
+      if (secao === "historia") {
+        conteudo.innerHTML = `
+          <h2>História</h2>
+          <p>O Corinthians foi fundado em 1910, em São Paulo, e é um dos maiores clubes do Brasil.</p>
+          <img src="r777229_1296x729_16-9.jpg">
+        `;
+      } 
+      else if (secao === "titulos") {
+        conteudo.innerHTML = `
+          <h2>Títulos</h2>
+          <ul>
+            <li>Mundial de Clubes - 2000 e 2012</li>
+            <li>Libertadores - 2012</li>
+            <li>Brasileirão - 7 vezes</li>
+            <li>Copa do Brasil - 3 vezes</li>
+            <li>Paulistão - mais de 30 títulos</li>
+          </ul>
+          <img src="alessandro.jpg">
+        `;
+      } 
+      else if (secao === "idolos") {
+        conteudo.innerHTML = `
+          <h2>Ídolos</h2>
+          <div class="galeria">
+            <div>
+              <img src="medico-e1556217095637.jpg" alt="Sócrates">
+              <p>Sócrates</p>
+            </div>
+            <div>
+              <img src="marcelinho_corinthians-e1702914906793.webp" alt="Marcelinho Carioca">
+              <p>Marcelinho Carioca</p>
+            </div>
+            <div>
+              <img src="Cassio-deixa-o-Corinthians-apos-12-anos-e1715967324273.webp" alt="Cássio">
+              <p>Cássio</p>
+            </div>
+          </div>
+        `;
+      }
+      else if (secao === "galeria") {
+        conteudo.innerHTML = `
+          <h2>Galeria de Fotos</h2>
+          <div class="galeria">
+            <img src="41bcfd9ab658ebaac1661f58080aad6b.jpg" alt="Arena Corinthians">
+            <img src="torcida_do_corinthians_fazendo_festa_durante_nnol.jpg" alt="Torcida do Corinthians">
+            <img src="torcida_do_corinthians_presente_da_neo_quimica_qnck.jpg" alt="Fiel Torcida">
+          </div>
+        `;
+      }
+    }
+  </script>
+</body>
+</html>
